@@ -1,0 +1,47 @@
+# ── Python ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Virtual Environment ──────────────────
+venv/
+.venv/
+env/
+pyvenv.cfg
+
+# ── Environment Variables ────────────────
+.env
+.env.*
+
+# ── Data / PDFs / Raw JSON ───────────────
+data/pdfs/
+data/raw/
+*.pdf
+
+# ── Vector Store / Embeddings ────────────
+*.faiss
+*.index
+chroma_db/
+vectorstore/
+
+# ── Jupyter / IDE ────────────────────────
+.ipynb_checkpoints/
+tempCodeRunnerFile.py
+.vscode/
+
+# ── Logs / OS ────────────────────────────
+*.log
+.DS_Store
+Thumbs.db
+
+# ── MongoDB / DB dumps ───────────────────
+*.bson
+dump/
+
+# ── Misc ─────────────────────────────────
+*.tmp
+*.bak
